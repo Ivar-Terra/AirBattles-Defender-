@@ -5,6 +5,7 @@ TagManager:
   serializedVersion: 3
   tags:
   - EnemyProjectile
+  - Tank
   layers:
   - Default
   - TransparentFX
