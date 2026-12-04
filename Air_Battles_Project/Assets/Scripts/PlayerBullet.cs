@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class EnemySnacher : MonoBehaviour
+public class PlayerBullet : MonoBehaviour
 {
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
