@@ -4,7 +4,7 @@ public class EnemySnatcher : MonoBehaviour
 {
     [SerializeField] float enemyMoveSpeed;
     [SerializeField] Transform tankTransform;
-    Rigidbody2D enemyRb;
+    Rigidbody2D enemyRb
     private void Start()
     {
         enemyRb = GetComponent<Rigidbody2D>();
@@ -16,4 +16,5 @@ public class EnemySnatcher : MonoBehaviour
         transform.up = direction;
         enemyRb.linearVelocity = transform.up * enemyMoveSpeed;
     }
+   
 }
