@@ -9,7 +9,7 @@ public class EnemySnatcher : MonoBehaviour
     [SerializeField] bool holdingTank;
     [SerializeField] bool aggressive;
     [SerializeField] Transform tankTransform;
-    Rigidbody2D enemyRb
+    Rigidbody2D enemyRb;
     private void Start()
     {
         enemyRb = GetComponent<Rigidbody2D>();

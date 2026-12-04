@@ -10,7 +10,7 @@ public class EnemyHP : MonoBehaviour
     {
         if (collision.collider.CompareTag("PlayerProjectile"))
         {
-            enemyHealth -= 
+            enemyHealth -= collision.gameObject.GetComponent<PlayerBullet>().DamageAmunt;
         }
 
 
