@@ -4,7 +4,6 @@ using UnityEngine;
 public class HP : MonoBehaviour
 {
     [SerializeField] int playerHealth = 15;
-    [SerializeField] int maxHealth = 15;
     [SerializeField] TextMeshProUGUI lives;
 
 
@@ -14,7 +13,7 @@ public class HP : MonoBehaviour
     }
 
     // Update is called once per frame
-    void OnCollisionEnter2D(Collision collision)
+    void OnCollisionEnter2D(UnityEngine.Collision2D collision)
     {
        if(collision.collider.CompareTag("EnemyProjectile"))
         {
