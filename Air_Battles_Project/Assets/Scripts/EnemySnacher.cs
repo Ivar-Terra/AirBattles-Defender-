@@ -6,14 +6,14 @@ public class EnemySnatcher : MonoBehaviour
     [SerializeField] float enemyMoveSpeed;
     [SerializeField] float snatchTime;
     [SerializeField] bool isSnatching;
+    [SerializeField] bool holdingTank;
+    [SerializeField] bool aggressive;
     [SerializeField] Transform tankTransform;
-
     Rigidbody2D enemyRb;
     private void Start()
     {
         enemyRb = GetComponent<Rigidbody2D>();
     }
-
     private void FixedUpdate()
     {
         if (!isSnatching)
@@ -22,9 +22,7 @@ public class EnemySnatcher : MonoBehaviour
             transform.up = direction;
             enemyRb.linearVelocity = transform.up * enemyMoveSpeed;
         }
-
     }
-
     IEnumerator SnatchTank()
     {
         isSnatching = true;
