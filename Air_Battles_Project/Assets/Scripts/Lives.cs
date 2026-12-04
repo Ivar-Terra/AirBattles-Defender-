@@ -11,9 +11,7 @@ public class HP : MonoBehaviour
     {
         playerHealth = 15;
     }
-
-    // Update is called once per frame
-    void OnCollisionEnter2D(UnityEngine.Collision2D collision)
+    void OnCollisionEnter2D(Collision2D collision)
     {
        if(collision.collider.CompareTag("EnemyProjectile"))
         {
@@ -32,7 +30,7 @@ public class HP : MonoBehaviour
         }
         if (playerHealth == 15)
         {
-            lives.text = "Lives: 3";
+            lives.text = "Lives: 3";    
         }
         if (playerHealth == 10)
         {
