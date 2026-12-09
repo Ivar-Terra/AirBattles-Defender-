@@ -4,20 +4,22 @@ using UnityEngine.InputSystem;
 public class PlayerController : MonoBehaviour
 {
     [SerializeField] Vector2 moveVector;
+    [SerializeField] float movespeed;
     Rigidbody2D PlayerRB;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+   
     void Start()
     {
         PlayerRB = GetComponent<Rigidbody2D>();
+
+        transform.Rotate(180, 0, 0);
     }
 
-    // Update is called once per frame
     public void OnMove(InputAction.CallbackContext context)
     {
         moveVector = context.ReadValue<Vector2>();
     }
     private void FixedUpdate()
     {
-        //PlayerRB.linearVelocity = moveVector * movespeed;
+        PlayerRB.linearVelocity = moveVector * movespeed;
     }
 }
