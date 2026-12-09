@@ -18,6 +18,6 @@ public class PlayerController : MonoBehaviour
     }
     private void FixedUpdate()
     {
-        PlayerRB.linearVelocity = moveVector * movespeed;
+        //PlayerRB.linearVelocity = moveVector * movespeed;
     }
 }
