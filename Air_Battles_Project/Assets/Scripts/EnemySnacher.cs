@@ -6,8 +6,8 @@ public class EnemySnatcher : MonoBehaviour
     [SerializeField] int enemyMoveSpeed;
     [SerializeField] float snatchTime;
     [SerializeField] bool isSearching;
-    [SerializeField] bool isSnatching;
-    [SerializeField] bool holdingTank;
+    [SerializeField] public bool isSnatching;
+    [SerializeField] public bool holdingTank;
     [SerializeField] bool aggressive;
     [SerializeField] Transform tankTransform;
     [SerializeField] Transform playerTransform;

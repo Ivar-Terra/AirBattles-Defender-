@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 3085080654669982707}
   - component: {fileID: 5894338013776463615}
   - component: {fileID: 7189161117336647723}
+  - component: {fileID: 6292341592836919573}
   m_Layer: 0
   m_Name: Tank
   m_TagString: Tank
@@ -214,3 +215,19 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.16, y: 0.02}
   m_EdgeRadius: 0
+--- !u!114 &6292341592836919573
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3300015796646922705}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4dd7124983818ec4cae3d692f7af023c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TankController
+  tankMoveSpeed: 2
+  roming: 1
+  gettingSnathed: 0
+  snathed: 0

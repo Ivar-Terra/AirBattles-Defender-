@@ -119,6 +119,17 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!114 &4279716 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 592296594003680884, guid: cdab4887f11464e4aa443902ef4b2c8c, type: 3}
+  m_PrefabInstance: {fileID: 1110153919557034206}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b352ddeb556578c4998733a43dab4cf5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemySnatcher
 --- !u!1 &344869955
 GameObject:
   m_ObjectHideFlags: 0
@@ -258,6 +269,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!4 &1075274594 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 818566007829045117, guid: 7e4e6e8ee25abd242983b2830d55c942, type: 3}
+  m_PrefabInstance: {fileID: 2073256402}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &1181429197 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 967089845689330066, guid: d0f5d4d9477eb4c45af07e386e06c570, type: 3}
@@ -410,6 +426,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 818566007829045117, guid: 7e4e6e8ee25abd242983b2830d55c942, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -6.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 818566007829045117, guid: 7e4e6e8ee25abd242983b2830d55c942, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.19
+      objectReference: {fileID: 0}
     - target: {fileID: 4889904332864955333, guid: 7e4e6e8ee25abd242983b2830d55c942, type: 3}
       propertyPath: m_Name
       value: Player
@@ -459,11 +483,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 7e4e6e8ee25abd242983b2830d55c942, type: 3}
---- !u!4 &2073256403 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 6409951349966594276, guid: 7e4e6e8ee25abd242983b2830d55c942, type: 3}
-  m_PrefabInstance: {fileID: 2073256402}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &2142235251
 GameObject:
   m_ObjectHideFlags: 0
@@ -620,14 +639,14 @@ PrefabInstance:
     - target: {fileID: 592296594003680884, guid: cdab4887f11464e4aa443902ef4b2c8c, type: 3}
       propertyPath: playerTransform
       value: 
-      objectReference: {fileID: 2073256403}
+      objectReference: {fileID: 1075274594}
     - target: {fileID: 3567835119042943837, guid: cdab4887f11464e4aa443902ef4b2c8c, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 1.42
+      value: 7.35
       objectReference: {fileID: 0}
     - target: {fileID: 3567835119042943837, guid: cdab4887f11464e4aa443902ef4b2c8c, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 1.58
+      value: 1.32
       objectReference: {fileID: 0}
     - target: {fileID: 3567835119042943837, guid: cdab4887f11464e4aa443902ef4b2c8c, type: 3}
       propertyPath: m_LocalPosition.z
@@ -661,6 +680,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 90
       objectReference: {fileID: 0}
+    - target: {fileID: 8767840986916839863, guid: cdab4887f11464e4aa443902ef4b2c8c, type: 3}
+      propertyPath: m_IsTrigger
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -676,11 +699,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 967089845689330066, guid: d0f5d4d9477eb4c45af07e386e06c570, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.01
+      value: 8.19
       objectReference: {fileID: 0}
     - target: {fileID: 967089845689330066, guid: d0f5d4d9477eb4c45af07e386e06c570, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -3.26
+      value: -3.32
       objectReference: {fileID: 0}
     - target: {fileID: 967089845689330066, guid: d0f5d4d9477eb4c45af07e386e06c570, type: 3}
       propertyPath: m_LocalPosition.z
@@ -717,6 +740,14 @@ PrefabInstance:
     - target: {fileID: 3300015796646922705, guid: d0f5d4d9477eb4c45af07e386e06c570, type: 3}
       propertyPath: m_Name
       value: Tank
+      objectReference: {fileID: 0}
+    - target: {fileID: 6292341592836919573, guid: d0f5d4d9477eb4c45af07e386e06c570, type: 3}
+      propertyPath: EnemySnacher
+      value: 
+      objectReference: {fileID: 4279716}
+    - target: {fileID: 6292341592836919573, guid: d0f5d4d9477eb4c45af07e386e06c570, type: 3}
+      propertyPath: tankMoveSpeed
+      value: 2
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
