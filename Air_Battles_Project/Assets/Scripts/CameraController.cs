@@ -6,6 +6,6 @@ public class CameraController : MonoBehaviour
 
     private void Update()
     {
-        transform.position = playerPos.position;
+        transform.position = playerPos.position - new Vector3(0,0,10);
     }
 }

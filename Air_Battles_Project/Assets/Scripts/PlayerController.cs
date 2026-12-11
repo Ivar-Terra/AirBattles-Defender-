@@ -32,7 +32,35 @@ public class PlayerController : MonoBehaviour
             transform.rotation = Quaternion.Euler(0, 0, 90);
         }
 
-       
+        if (moveVector.y > 0)
+        {
+            transform.rotation = Quaternion.Euler(0, 0, 0);
+        }
+        else if (moveVector.y < 0)
+        {
+            transform.rotation = Quaternion.Euler(0, 0, 180);
+
+        }
+
+        if (moveVector.y > 0 && moveVector.x > 0)
+        {
+            transform.rotation = Quaternion.Euler(0, 0, -45);
+        }
+        else if (moveVector.y < 0 && moveVector.x < 0)
+        {
+            transform.rotation = Quaternion.Euler(0, 0, 135);
+
+        }
+
+        if (moveVector.y > 0 && moveVector.x < 0)
+        {
+            transform.rotation = Quaternion.Euler(0, 0, 45);
+        }
+        else if (moveVector.y < 0 && moveVector.x > 0)
+        {
+            transform.rotation = Quaternion.Euler(0, 0, -135);
+
+        }
     }
 
     public void OnBoost(InputAction.CallbackContext context)
